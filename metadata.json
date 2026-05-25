@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Sales Dashboard",
+  "description": "A high-precision interactive dashboard for visualizing sales data, product performance, and payment trends with advanced filtering and sorting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700&family=Georgia:ital,wght@1,400&display=swap');
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #141414;
+}
+
+.serif {
+  font-family: 'Georgia', serif;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #141414 !important;
+  outline-offset: 2px !important;
+}
+
+/* Accessible focus visible on dark components */
+[class*="bg-[#141414]"] button:focus-visible {
+  outline: 3px solid #ffffff !important;
+  outline-offset: 2px !important;
+}
+
